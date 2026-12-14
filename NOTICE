@@ -1,0 +1,7 @@
+Compactified Lean 4 Formalizations of Finite-Time Blowup for 3D Navier–Stokes and Euler
+Copyright 2026 Andrew Pullin
+
+Derived from `openai/NavierStokesAndEuler` (https://github.com/openai/NavierStokesAndEuler),
+Copyright OpenAI, licensed under the Apache License, Version 2.0.
+All original `ComparatorChallenges/` specification files, `lean-toolchain`, and
+`lake-manifest.json` pins are preserved unmodified.
